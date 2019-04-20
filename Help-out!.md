@@ -1,0 +1,2 @@
+This project is pretty simple right now, and could always benefit from some new work or improvements. Feel free to contribute!
+If you want to talk to someone about helping with the project, please email "tkovach@imsa.edu"
